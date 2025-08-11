@@ -1,0 +1,4 @@
+GET https://fonts.googleapis.com/css2
+    ?family=Material+Symbols+Outlined
+    #names must be alphabetical
+    &icon_names=calendar_add_on,chat,directions,home,keyboard_arrow_down,keyboard_arrow_left,keyboard_arrow_right,keyboard_arrow_up,loyalty
